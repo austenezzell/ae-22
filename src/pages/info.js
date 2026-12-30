@@ -42,7 +42,7 @@ const IndexPage = ({ data }) => {
             </div>
             <div className="block">
               <h4 className="sm-type">Portfolios past</h4>
-              <p className="sm-type"><a href="http://2021.austenezzell.com/">2021</a>, <a href="http://2018.austenezzell.com/">2018</a>, <a href="http://2017.austenezzell.com/">2017</a>, <a href="http://2016.austenezzell.com/">2016</a>, <a href="http://2015.austenezzell.com/">2015</a>, <a href="http://2014.austenezzell.com/">2014</a>, <a href="http://2013.austenezzell.com/">2013</a>. Older versions lost.</p>
+              <p className="sm-type"><a target="_blank" rel="noopener" href="http://2021.austenezzell.com/">2021</a>, <a target="_blank" rel="noopener" href="http://2018.austenezzell.com/">2018</a>, <a target="_blank" rel="noopener" href="http://2017.austenezzell.com/">2017</a>, <a target="_blank" rel="noopener" href="http://2016.austenezzell.com/">2016</a>, <a target="_blank" rel="noopener" href="http://2015.austenezzell.com/">2015</a>, <a target="_blank" rel="noopener" href="http://2014.austenezzell.com/">2014</a>, <a target="_blank" rel="noopener" href="http://2013.austenezzell.com/">2013</a>. Older versions lost.</p>
             </div>
             <div className="block double-m">
               <p className="sm-type">Feel free to reach out about collaborations</p>
